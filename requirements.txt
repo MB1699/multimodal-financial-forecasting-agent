@@ -1,0 +1,9 @@
+streamlit>=1.41.0
+pandas>=2.2.0
+plotly>=5.24.0
+requests>=2.32.0
+yfinance>=0.2.51
+transformers>=4.46.0
+torch>=2.4.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
